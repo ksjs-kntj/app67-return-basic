@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>app67-return-basic</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+    button { padding: 10px 20px; font-size: 16px; }
+    p { margin-top: 20px; font-size: 18px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>app67-return-basic</h1>
+  <p>関数で <code>return</code> した値を、ボタンを押すと画面に表示するシンプル練習アプリです 🎯</p>
+
+  <button id="btn">値を表示</button>
+  <p id="result">ここに表示されます</p>
+
+  <script>
+    // ==================================================
+    // app67-return-basic / script
+    // 目的：関数で値を返し、ボタン押下で表示する
+    // ==================================================
+
+    /*---- DOM参照 ---------------------------*/
+    const btnEl = document.getElementById('btn');
+    const resultEl = document.getElementById('result');
+
+    /*---- 関数定義 ---------------------------*/
+    // TODO: 何かの値を return する関数を作る
+    const returnFunc = (sampleData) => {
+      return sampleData;
+    };
+
+    /*---- メイン処理 ---------------------------*/
+    // TODO: 関数を呼び出して戻り値を受け取り、表示用の変数に入れる
+    const displayFunc = () => {
+      // 材料（"テストだよ"）を渡して工場に入れる
+      const returnValue = returnFunc("テストだよ");
+      // 出荷された完成品を表示
+      resultEl.textContent = returnValue;
+    };
+
+    /*---- イベント登録 ---------------------------*/
+    // TODO: ボタンが押されたらメイン処理を実行し、result に反映する
+    btnEl.addEventListener('click', () => {
+      displayFunc();
+    });
+  </script>
+</body>
+</html>
